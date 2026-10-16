@@ -70,19 +70,7 @@ Distributed analysis of millions of chess games using PySpark RDDs — move stra
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-![Aman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aman23000&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aman23000&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
-
-</div>
-
----
-
-<div align="center">
 
 *Open to data engineering, ML engineering, and software development roles.*
 
