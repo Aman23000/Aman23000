@@ -6,9 +6,6 @@
 
 Building production-grade data systems, ML pipelines, and AI applications.
 
-[![LinkedIn](https://www.linkedin.com/in/jamanbuilds/)
-[![GitHub followers](https://img.shields.io/github/followers/Aman23000?style=for-the-badge&logo=github)](https://github.com/Aman23000)
-
 </div>
 
 ---
